@@ -95,6 +95,6 @@ Creamos las sub interfaces en el router:
 Y por ultimo colocamos:
 * Router(config)#ip routing
 
-##Retos Presentados
+## Retos Presentados
 Retos   presentados   durante   el   desarrollo   de   la   práctica: Uno de los grandes retos durante la practica fue la parte de realizar los enlaces troncales, ya que creiamos que los estabamos haciendo bien, pero a la hora de verificar, las pcs que estaban en diferentes vlan no lograban conectarse entre si.
 
