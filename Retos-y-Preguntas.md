@@ -26,7 +26,7 @@ La conectividad de entre PCs pertenecientes a VLAN distintas depende de la confi
 
 ![Pregunta 8](https://user-images.githubusercontent.com/125577841/229955954-e29b8432-9b96-42af-9f9a-27b2452d1900.png)
 
-El switch asignado como puente raiz fue el 1, como se muestra acontinuacion es el de menor valor del root ID. 
+El switch asignado como puente raiz fue el 2, como se muestra acontinuacion es el de menor valor del root ID. Esto es debido ya que el puente raiz debe ser el mas proximo al router ya que puede ser la puerta de enlace y minimizar el trafico de la red.
 
 ### 9. Verifique que sea posible hacer Telnet desde un PCa los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
