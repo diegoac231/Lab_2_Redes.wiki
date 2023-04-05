@@ -6,7 +6,7 @@
 ## Introducción
 En esta Wiki se describira y explicara la Configuración y simulación de una Red LAN con la topologia dada.
 
-## Contrucción cableado estructurado y configuración inicial
+## Contrucción y configuración inicial
 Lo primero que hicimos fue colocar 3 switches CISCO Serie 2960, 6 PCs y un router Cisco 2811 en la ventana lógica de Cicsco Packet Tracer. Después hicimos las respectivas conexiones tal y como la actividad nos pedía. Ya con todos los dispositivos conectados configuras las direcciones IP, las máscaras de subred y la puerta de enlace predeterminada (Default Gateway) para cada PC según las características proporcionadas.  Ya con las PCs configuradas, empezamos con las creaciones de las VLANs, primero configuramos la VLAN 99 (el cual es la VLAN nativa), le asignamos su dirección IP, mascara de subred y la puerta de enlace predeterminada: 
 
 * Dirección IP VLAN 99 switch 1: 172.164.99.2 
