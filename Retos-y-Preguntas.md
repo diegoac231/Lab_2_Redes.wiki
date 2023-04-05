@@ -14,6 +14,7 @@ Retos   presentados   durante   el   desarrollo   de   la   práctica: Uno de lo
 
 
 ### 6. Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.
-* ping PUERTA DE ENLACE
+* Comando a utilizar "ping" dirección IP de la otra pc
+* Comando a utilizar "ping" PUERTA DE ENLACE
 
 ![Pregunta 3](https://user-images.githubusercontent.com/125577841/229949082-60613d75-69b0-4ca2-a662-737419b06206.png)
