@@ -18,3 +18,11 @@ Retos   presentados   durante   el   desarrollo   de   la   práctica: Uno de lo
 * Comando a utilizar "ping" PUERTA DE ENLACE
 
 ![Pregunta 3](https://user-images.githubusercontent.com/125577841/229949082-60613d75-69b0-4ca2-a662-737419b06206.png)
+
+La conectividad de entre PCs pertenecientes a VLAN distintas depende de la configuracion del router.
+
+### 8. Verifique  que el  protocolo  STP  esté  configurado.  ¿Qué  comando  CISCO  debe utilizar?¿Cuál  Switch  fue asignado como puente raíz?¿Por qué?Capture la verificación realizada.
+*show spanning tree
+
+![Pregunta 8](https://user-images.githubusercontent.com/125577841/229955954-e29b8432-9b96-42af-9f9a-27b2452d1900.png)
+
