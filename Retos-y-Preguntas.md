@@ -4,10 +4,10 @@ Retos   presentados   durante   el   desarrollo   de   la   práctica: Uno de lo
 ## Preguntas
 ### 3."Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debeutilizar? Capture la verificación realizada."
 * Comando a utlizar es "ipconfig"
-* Comando a utilizar es "ping" a las respectivas IPs
+
 
 ![Pregunta 3](https://user-images.githubusercontent.com/125577841/229949082-60613d75-69b0-4ca2-a662-737419b06206.png)
-![Pregunta 32](https://user-images.githubusercontent.com/125577841/229949148-b54aeb59-ed8e-48e5-82ab-5017d453fe41.png)
+
 
 ### 5."Verifique  que  se  hayan  creado  y  configurado  correctamente  las  VLANs.  ¿Qué  comando  CISCO  debe utilizar? Capture la verificación realizada."
 * Comando a utilizar es "show vlan brief"
@@ -17,3 +17,4 @@ Retos   presentados   durante   el   desarrollo   de   la   práctica: Uno de lo
 
 ### 6. Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué?Capture la verificación realizada.
 * ping PUERTA DE ENLACE
+![Pregunta 32](https://user-images.githubusercontent.com/125577841/229949148-b54aeb59-ed8e-48e5-82ab-5017d453fe41.png)
