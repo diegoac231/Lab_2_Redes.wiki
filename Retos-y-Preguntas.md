@@ -26,3 +26,20 @@ La conectividad de entre PCs pertenecientes a VLAN distintas depende de la confi
 
 ![Pregunta 8](https://user-images.githubusercontent.com/125577841/229955954-e29b8432-9b96-42af-9f9a-27b2452d1900.png)
 
+### 9. Verifique que sea posible hacer Telnet desde un PCa los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+* Comando a utilizar "do show run" para ver las conexiones telnet que tiene
+* Comando a utilizar "Telnet (IP)" para manipular el switch o router desde otro pc 
+
+#### Switch:
+<img width="1362" alt="telnet switch 1" src="https://user-images.githubusercontent.com/78186138/229972317-b1c791a1-0aeb-4c32-9f0e-1472fa7fa9c8.png">
+
+
+#### Router:
+<img width="1507" alt="Telnet router" src="https://user-images.githubusercontent.com/78186138/229972374-4f0db878-ad22-4c19-a8a7-b711f9429cd8.png">
+
+
+
+### 10. Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador deCisco Packet Tracer (vista simulación).
+
+
